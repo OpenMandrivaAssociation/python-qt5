@@ -5,10 +5,10 @@
 Summary:	Set of Python bindings for Trolltech's Qt application framework
 Name:		python-qt5
 Version:	5.15.11
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Development/KDE and Qt
-Url:		https://www.riverbankcomputing.co.uk/software/pyqt/intro
+Url:		https://riverbankcomputing.com/software/pyqt/intro
 Source0:	https://files.pythonhosted.org/packages/source/P/PyQt5/PyQt5-%{version}.tar.gz
 Patch0:		python-qt5-5.15.11-pyweakref.patch
 #Patch1:		PyQt5_gpl-5.6-dbus_ftbfs.patch
