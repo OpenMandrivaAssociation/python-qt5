@@ -5,7 +5,7 @@
 Summary:	Set of Python bindings for Trolltech's Qt application framework
 Name:		python-qt5
 Version:	5.15.11
-Release:	4
+Release:	5
 License:	GPLv2+
 Group:		Development/KDE and Qt
 Url:		https://riverbankcomputing.com/software/pyqt/intro
@@ -29,7 +29,6 @@ BuildRequires:	pkgconfig(Qt5Bluetooth)
 BuildRequires:	pkgconfig(Qt5Core)
 BuildRequires:	pkgconfig(Qt5DBus)
 BuildRequires:	cmake(Qt5Designer)
-BuildRequires:	cmake(Qt5Enginio)
 BuildRequires:	pkgconfig(Qt5Gui)
 BuildRequires:	pkgconfig(Qt5Help)
 BuildRequires:	pkgconfig(Qt5Location)
@@ -62,7 +61,6 @@ Requires:	%{name}-core = %{EVRD}
 Requires:	%{name}-dbus = %{EVRD}
 Requires:	%{name}-bluetooth = %{EVRD}
 Requires:	%{name}-designer = %{EVRD}
-Requires:	%{name}-enginio = %{EVRD}
 Requires:	%{name}-gui = %{EVRD}
 Requires:	%{name}-location = %{EVRD}
 Requires:	%{name}-multimedia = %{EVRD}
@@ -154,19 +152,6 @@ PyQt 5 bluetooth.
 
 %files bluetooth
 %{py_platsitedir}/PyQt5/QtBluetooth.abi3*.so
-
-#------------------------------------------------------------
-
-%package enginio
-Summary:	PyQt 5 enginio
-Group:		Development/KDE and Qt
-Requires:	%{name}-core = %{EVRD}
-
-%description enginio
-PyQt 5 enginio (cloud storage).
-
-%files enginio
-%{py_platsitedir}/PyQt5/Enginio.abi3*.so
 
 #------------------------------------------------------------
 
