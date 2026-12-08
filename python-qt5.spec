@@ -5,7 +5,7 @@
 Summary:	Set of Python bindings for Trolltech's Qt application framework
 Name:		python-qt5
 Version:	5.15.11
-Release:	5
+Release:	6
 License:	GPLv2+
 Group:		Development/KDE and Qt
 Url:		https://riverbankcomputing.com/software/pyqt/intro
@@ -88,6 +88,7 @@ Requires:	%{name}-xml = %{EVRD}
 Requires:	%{name}-xmlpatterns = %{EVRD}
 Requires:	%{name}-x11extras = %{EVRD}
 Provides:	PyQt5 = %{EVRD}
+Obsoletes:	python-qt5-enginio
 
 %description
 PyQt is a set of Python bindings for Trolltech's Qt application framework.
